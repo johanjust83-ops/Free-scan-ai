@@ -1,0 +1,7 @@
+{
+  "name": "NutriZen",
+  "description": "Votre compagnon nutritionnel 100% gratuit. Scannez vos repas, obtenez une analyse par IA, suivez vos progrès et recevez des conseils personnalisés, le tout sans aucun frais ni abonnement.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
